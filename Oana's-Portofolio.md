@@ -1,3 +1,11 @@
 # Title of my document
 ## Sub-title
 Here is my doumentation
+
+|sectiunea 1|sectiunea 2|sectiunea 3|
+---|---|---
+|Test Text|Test Text|Test Text|
+
+| col1 | col2 | col3 |
+--- | --- | ---
+| col1 text | col2 text | col3 text |
