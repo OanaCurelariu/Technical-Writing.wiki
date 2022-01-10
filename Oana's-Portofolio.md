@@ -21,3 +21,11 @@ Test table template
 [Contact me here](mailto:oana820@gmail.com)
 
 ## Sub-title 2
+
+### Video embed test:
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=JxS5E-kZc2s">
+         <img src="https://img.youtube.com/vi/JxS5E-kZc2s/0.jpg" style="width:100%;">
+      </a>
+</div>
