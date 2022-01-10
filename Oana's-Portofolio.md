@@ -1,3 +1,7 @@
+# Table of Contents
+1. [Sub-title](#Sub-title)
+2. [Sub-title 2](#Sub-title-2)
+
 # Title of my document
 ## Sub-title
 Here is my doumentation
@@ -15,3 +19,5 @@ Test table template
 ![cat](https://github.com/OanaCurelariu/Technical-Writing/blob/main/Kxu_7mQS_400x400.jpg)
 
 [Contact me here](mailto:oana820@gmail.com)
+
+## Sub-title 2
