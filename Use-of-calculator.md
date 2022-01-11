@@ -6,3 +6,4 @@
 
 Below you can see a print screen:
 
+![calculator](https://github.com/OanaCurelariu/Technical-Writing/blob/main/517e815b8ddc197c6204746fc0b547f8.png)
